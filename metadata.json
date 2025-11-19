@@ -1,0 +1,6 @@
+{
+  "name": "cssOS",
+  "description": "Une simulation d'un système d'exploitation de bureau simple construite avec React, TypeScript et Tailwind CSS. Comprend un système de fenêtrage, une barre des tâches et plusieurs applications, dont certaines sont optimisées par l'API Gemini.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
